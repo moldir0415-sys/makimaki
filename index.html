@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAKI MAKI — Суши және пицца</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">MAKI MAKI</a>
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Мәзір" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="#menu">Мәзір</a>
+      <a href="#top-sales">Топ сатылым</a>
+      <a href="#branch">Филиал</a>
+      <a href="#order" class="nav-order">Заказать</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-visual">
+        <img
+          src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&q=80"
+          alt="Суши және пицца"
+          width="800"
+          height="500"
+        >
+        <span class="hero-badge">ТАРАЗДАҒЫ №1</span>
+      </div>
+      <div class="hero-cta">
+        <h1>СУШИ. ПИЦЦА.<br>ЖЫЛДАМ.</h1>
+        <p>Жаңа дайындалған суши, пицца және жылдам жеткізу.</p>
+        <div class="hero-actions">
+          <a href="#order" class="btn btn-dark">ЗАКАЗАТЬ</a>
+          <a href="#menu" class="btn btn-outline">МЕНЮ</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories" id="menu">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab active" role="tab" data-category="sushi" aria-selected="true">СУШИ</button>
+        <button type="button" class="tab" role="tab" data-category="pizza" aria-selected="false">ПИЦЦА</button>
+        <button type="button" class="tab" role="tab" data-category="sets" aria-selected="false">СЕТТЕР</button>
+      </div>
+    </section>
+
+    <section class="products" id="top-sales">
+      <h2>ТОП САТЫЛЫМ</h2>
+      <div class="product-list" id="productList"></div>
+    </section>
+
+    <section class="features">
+      <div class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"/>
+          <path d="M12 7v5l3 2"/>
+        </svg>
+        <span>ЖЫЛДАМ<br>ЖЕТКІЗУ</span>
+      </div>
+      <div class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 2l2.4 7.4H22l-6 4.6 2.3 7L12 16.8 5.7 21l2.3-7-6-4.6h7.6L12 2z"/>
+        </svg>
+        <span>САПАЛЫ<br>ӨНІМ</span>
+      </div>
+    </section>
+
+    <section class="branch" id="branch">
+      <h3>ФИЛИАЛ</h3>
+      <hr>
+      <p class="branch-city">Тараз қ.</p>
+      <p class="branch-address">Төле би 27, ТРЦ Март, 3-қабат</p>
+      <p class="branch-hours">10:00–22:00</p>
+      <div class="social-actions">
+        <a href="https://instagram.com" class="btn-social btn-insta" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c2.7 0 3 .01 4 .05 1.1.05 1.7.24 2.1.4.5.2.9.44 1.3.84.4.4.64.8.84 1.3.16.4.35 1 .4 2.1.04 1.1.05 1.4.05 4s-.01 3-.05 4c-.05 1.1-.24 1.7-.4 2.1-.2.5-.44.9-.84 1.3-.4.4-.8.64-1.3.84-.4.16-1-.35-2.1.4-1.1.04-1.4.05-4 .05s-3-.01-4-.05c-1.1-.05-1.7-.24-2.1-.4-.5-.2-.9-.44-1.3-.84-.4-.4-.64-.8-.84-1.3-.16-.4-.35-1-.4-2.1-.04-1.1-.05-1.4-.05-4s.01-3 .05-4c.05-1.1.24-1.7.4-2.1.2-.5.44-.9.84-1.3.4-.4.8-.64 1.3-.84.4-.16 1-.35 2.1-.4 1-.04 1.3-.05 4-.05zm0 1.8c-2.6 0-2.9.01-4 .04-1 .05-1.5.22-1.9.37-.5.18-.8.4-1.2.74-.34.34-.56.7-.74 1.2-.15.4-.32.9-.37 1.9-.03 1.1-.04 1.4-.04 4s.01 2.9.04 4c.05 1 .22 1.5.37 1.9.18.5.4.8.74 1.2.34.34.7.56 1.2.74.4.15.9.32 1.9.37 1.1.03 1.4.04 4 .04s2.9-.01 4-.04c1-.05 1.5-.22 1.9-.37.5-.18.8-.4 1.2-.74.34-.34.56-.7.74-1.2.15-.4.32-.9.37-1.9.03-1.1.04-1.4.04-4s-.01-2.9-.04-4c-.05-1-.22-1.5-.37-1.9-.18-.5-.4-.8-.74-1.2-.34-.34-.7-.56-1.2-.74-.4-.15-.9-.32-1.9-.37-1.1-.03-1.4-.04-4-.04zm0 3.2a5.8 5.8 0 1 0 0 11.6 5.8 5.8 0 0 0 0-11.6zm0 9.6a3.8 3.8 0 1 1 0-7.6 3.8 3.8 0 0 1 0 7.6zm6.2-9.9a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z"/></svg>
+          Insta
+        </a>
+        <a href="https://wa.me/77000000000" class="btn-social btn-wa" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.1-.3 0-.5-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.3-.2.3-1 1-1 2.4s1 2.8 1.2 3c.2.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.8-.7 2.1-1.4.2-.7.2-1.3.2-1.4 0-.1-.2-.2-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.2-1.3c1.5.8 3.2 1.3 4.8 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3c-.9-1.3-1.4-2.8-1.4-4.5 0-4.5 3.7-8.2 8.2-8.2s8.2 3.7 8.2 8.2-3.7 8.2-8.2 8.2z"/></svg>
+          WA
+        </a>
+      </div>
+    </section>
+
+    <section class="order-cta" id="order">
+      <p>Тапсырыс беру үшін WhatsApp арқылы хабарласыңыз немесе филиалға келіңіз.</p>
+      <a href="https://wa.me/77000000000" class="btn btn-dark btn-full">WhatsApp арқылы заказ</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo logo-light">MAKI MAKI</span>
+        <p>© 2024. Барлық құқықтар қорғалған.</p>
+      </div>
+      <button type="button" class="back-top" id="backTop" aria-label="Жоғарыға">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <div class="sticky-bar" id="stickyBar">
+    <span>ЖАҚЫН АРАДА ЖЕТКІЗУ</span>
+    <span class="arrow">→</span>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
